@@ -1,0 +1,14 @@
+{
+    "title": "Example Platform Alpha",
+    "images": [
+        { "src": "pfp.png", "alt": "Screenshot 1" },
+        { "src": "pfp.png", "alt": "Screenshot 2" },
+        { "src": "pfp.png", "alt": "Screenshot 3" },
+        { "src": "pfp.png", "alt": "Screenshot 4" },
+        { "src": "pfp.png", "alt": "Screenshot 5" },
+        { "src": "pfp.png", "alt": "Screenshot 6" },
+        { "src": "pfp.png", "alt": "Screenshot 7" },
+        { "src": "pfp.png", "alt": "Screenshot 8" },
+        { "src": "pfp.png", "alt": "Screenshot 9" }
+    ]
+}

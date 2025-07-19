@@ -1,0 +1,10 @@
+{
+    "title": "Example Platform Gamma",
+    "images": [
+        { "src": "pfp.png", "alt": "Screenshot 1" },
+        { "src": "pfp.png", "alt": "Screenshot 2" },
+        { "src": "pfp.png", "alt": "Screenshot 3" },
+        { "src": "pfp.png", "alt": "Screenshot 4" },
+        { "src": "pfp.png", "alt": "Screenshot 5" }
+    ]
+}
