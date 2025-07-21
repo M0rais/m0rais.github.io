@@ -1,0 +1,32 @@
+{
+  "title": "All Students",
+  "images": [
+    { "src": "home_white.png", "alt": "Home (White)" },
+    { "src": "login_white.png", "alt": "Login (White)" },
+    { "src": "register_white.png", "alt": "Register (White)" },
+    { "src": "recover_white.png", "alt": "Recover (White)" },
+    { "src": "dashboard_white.png", "alt": "Dashboard (White)" },
+    { "src": "pre_exam_white.png", "alt": "Pre Exam (White)" },
+    { "src": "exam_white.png", "alt": "Exam (White)" },
+    { "src": "exam_select_white.png", "alt": "Exam Select (White)" },
+    { "src": "exam_cancel_white.png", "alt": "Exam Cancel (White)" },
+    { "src": "exam_finish_white.png", "alt": "Exam Finish (White)" },
+    { "src": "exam_wrong_white.png", "alt": "Exam Wrong (White)" },
+    { "src": "exam_correct_white.png", "alt": "Exam Correct (White)" },
+    { "src": "exam_profile_white.png", "alt": "Exam Profile (White)" },
+
+    { "src": "home_black.png", "alt": "Home (Black)" },
+    { "src": "login_black.png", "alt": "Login (Black)" },
+    { "src": "register_black.png", "alt": "Register (Black)" },
+    { "src": "recover_black.png", "alt": "Recover (Black)" },
+    { "src": "dashboard_black.png", "alt": "Dashboard (Black)" },
+    { "src": "pre_exam_black.png", "alt": "Pre Exam (Black)" },
+    { "src": "exam_black.png", "alt": "Exam (Black)" },
+    { "src": "exam_select_black.png", "alt": "Exam Select (Black)" },
+    { "src": "exam_cancel_black.png", "alt": "Exam Cancel (Black)" },
+    { "src": "exam_finish_black.png", "alt": "Exam Finish (Black)" },
+    { "src": "exam_wrong_black.png", "alt": "Exam Wrong (Black)" },
+    { "src": "exam_correct_black.png", "alt": "Exam Correct (Black)" },
+    { "src": "exam_profile_black.png", "alt": "Exam Profile (Black)" }
+  ]
+}
