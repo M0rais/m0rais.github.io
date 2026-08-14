@@ -1,0 +1,27 @@
+{
+  "title": "ShutUpAndTravel",
+  "images": [
+    { "src": "shut_up_and_travel/dashboard_white.jpg", "alt": "Dashboard (White)" },
+    { "src": "shut_up_and_travel/dashboard_black.jpg", "alt": "Dashboard (Black)" },
+    { "src": "shut_up_and_travel/overview_white.jpg", "alt": "Trip Overview (White)" },
+    { "src": "shut_up_and_travel/overview_black.jpg", "alt": "Trip Overview (Black)" },
+    { "src": "shut_up_and_travel/overview_top_accommodation_white.jpg", "alt": "Overview - Top Accommodation (White)" },
+    { "src": "shut_up_and_travel/overview_winning_accommodation_black.jpg", "alt": "Overview - Winning Accommodation (Black)" },
+    { "src": "shut_up_and_travel/dates_empty_white.jpg", "alt": "Dates - Empty (White)" },
+    { "src": "shut_up_and_travel/dates_empty_black.jpg", "alt": "Dates - Empty (Black)" },
+    { "src": "shut_up_and_travel/dates_filled_white.jpg", "alt": "Dates - Filled (White)" },
+    { "src": "shut_up_and_travel/dates_filled_black.jpg", "alt": "Dates - Filled (Black)" },
+    { "src": "shut_up_and_travel/accommodation_detail_white.jpg", "alt": "Accommodation Detail (White)" },
+    { "src": "shut_up_and_travel/accommodation_transport_black.jpg", "alt": "Accommodation Detail - Transport (Black)" },
+    { "src": "shut_up_and_travel/participants_white.jpg", "alt": "Participants (White)" },
+    { "src": "shut_up_and_travel/participants_black.jpg", "alt": "Participants (Black)" },
+    { "src": "shut_up_and_travel/payments_pending_white.jpg", "alt": "Payments - Pending (White)" },
+    { "src": "shut_up_and_travel/payments_paid_white.jpg", "alt": "Payments - Paid (White)" },
+    { "src": "shut_up_and_travel/payments_paid_black.jpg", "alt": "Payments - Paid (Black)" },
+    { "src": "shut_up_and_travel/results_white.jpg", "alt": "Smart Match Results (White)" },
+    { "src": "shut_up_and_travel/results_black.jpg", "alt": "Smart Match Results (Black)" },
+    { "src": "shut_up_and_travel/invitations_white.jpg", "alt": "Invitations (White)" },
+    { "src": "shut_up_and_travel/invitations_black.jpg", "alt": "Invitations (Black)" },
+    { "src": "shut_up_and_travel/settings_appearance_black.jpg", "alt": "Settings - Appearance (Black)" }
+  ]
+}
